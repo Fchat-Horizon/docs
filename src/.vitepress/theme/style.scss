@@ -46,6 +46,8 @@
 @use 'sass:color';
 
 :root {
+  --horizon-font-display: 'Fredoka Variable', var(--vp-font-family-base);
+
   --vp-c-default-1: var(--vp-c-gray-1);
   --vp-c-default-2: var(--vp-c-gray-2);
   --vp-c-default-3: var(--vp-c-gray-3);

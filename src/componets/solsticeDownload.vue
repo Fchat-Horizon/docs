@@ -34,9 +34,7 @@
         />
       </div>
       <div class="solstice-headings">
-        <h2 class="solstice-title">
-          On the go? Try <span class="solstice-brand">Solstice</span>
-        </h2>
+        <h2 class="solstice-title">On the go? Try Solstice</h2>
         <p class="solstice-sub">
           Solstice is an independent fork of Horizon for
           <b>Android and iOS</b>, built with the Horizon team's blessing.
@@ -120,13 +118,11 @@
 </template>
 
 <style lang="scss" scoped>
-  $solstice-gradient: linear-gradient(120deg, #3ddc84 10%, #6f4bb0 100%);
-
   .solstice-card {
     margin-top: 2.5rem;
     padding: 1.75rem 1.5rem;
     border: 1px solid var(--vp-c-divider);
-    border-radius: 12px;
+    border-radius: 8px;
     background: var(--vp-c-bg-soft);
     text-align: left;
   }
@@ -170,14 +166,6 @@
     line-height: 1.25;
   }
 
-  .solstice-brand {
-    background: $solstice-gradient;
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    color: transparent;
-  }
-
   .solstice-sub {
     font-size: 0.95rem;
     color: var(--vp-c-text-2);
@@ -198,29 +186,19 @@
     background-color: var(--vp-button-brand-bg);
     color: var(--vp-button-brand-text) !important;
     border: 1px solid var(--vp-button-brand-border);
-    border-radius: 10px;
+    border-radius: 8px;
     font-size: 1rem;
     font-weight: 600;
     text-decoration: none !important;
     transition:
       background-color 0.2s,
-      border-color 0.2s,
-      box-shadow 0.2s,
-      transform 0.15s;
+      border-color 0.2s;
     cursor: pointer;
-    box-shadow: 0 4px 16px rgba(111, 75, 176, 0.28);
 
     &:hover {
       background-color: var(--vp-button-brand-hover-bg);
       border-color: var(--vp-button-brand-hover-border);
       color: var(--vp-button-brand-hover-text) !important;
-      box-shadow: 0 6px 24px rgba(111, 75, 176, 0.48);
-      transform: translateY(-2px);
-    }
-
-    &:active {
-      transform: translateY(0);
-      box-shadow: 0 2px 8px rgba(111, 75, 176, 0.2);
     }
 
     &--loading {

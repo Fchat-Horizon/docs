@@ -43,7 +43,7 @@ onMounted(() => {
 
 <div class="download-page">
   <div class="download-hero">
-    <h1 class="download-title">Download <span class="dl-brand">Horizon</span></h1>
+    <h1 class="download-title">Download Horizon</h1>
     <p class="download-subtitle">
       <span v-if="ver">Version {{ ver }}</span>
       <span v-else>Free &amp; open source, always and forever!</span>
@@ -67,8 +67,6 @@ onMounted(() => {
 </div>
 
 <style lang="scss">
-$dl-gradient: linear-gradient(120deg, #b63f53 30%, #eebe6e 100%);
-
 .download-page {
   max-width: 740px;
   margin: 0 auto;
@@ -81,19 +79,11 @@ $dl-gradient: linear-gradient(120deg, #b63f53 30%, #eebe6e 100%);
 }
 
 .download-title {
+  font-family: var(--horizon-font-display);
   font-size: 2.8rem !important;
-  font-weight: 700;
+  font-weight: 600;
   margin-bottom: 0.5rem !important;
   line-height: 1.15;
-}
-
-.dl-brand {
-  background: $dl-gradient;
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  color: transparent;
-  display: inline-block;
 }
 
 .download-subtitle {
@@ -110,7 +100,7 @@ $dl-gradient: linear-gradient(120deg, #b63f53 30%, #eebe6e 100%);
 
 .download-divider {
   height: 1px;
-  background: linear-gradient(to right, transparent, var(--vp-c-divider) 30%, var(--vp-c-divider) 70%, transparent);
+  background: var(--vp-c-divider);
   margin: 0 0 0.5rem;
 }
 

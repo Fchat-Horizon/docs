@@ -18,9 +18,7 @@
         />
       </div>
       <div class="solstice-banner-text">
-        <p class="solstice-banner-title">
-          Horizon, now on <span class="solstice-banner-brand">mobile</span>
-        </p>
+        <p class="solstice-banner-title">Horizon, now on mobile</p>
         <p class="solstice-banner-sub">
           Meet <b>Solstice</b>, our community fork for Android and iOS. Take
           F-Chat with you!
@@ -41,8 +39,6 @@
 </template>
 
 <style lang="scss" scoped>
-  $solstice-gradient: linear-gradient(120deg, #3ddc84 10%, #6f4bb0 100%);
-
   .solstice-banner {
     max-width: 1152px;
     margin: 1rem auto 0;
@@ -55,7 +51,7 @@
     gap: 1.25rem;
     padding: 1.4rem 1.6rem;
     border: 1px solid var(--vp-c-divider);
-    border-radius: 14px;
+    border-radius: 8px;
     background: var(--vp-c-bg-soft);
   }
 
@@ -89,14 +85,6 @@
     line-height: 1.25;
   }
 
-  .solstice-banner-brand {
-    background: $solstice-gradient;
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    color: transparent;
-  }
-
   .solstice-banner-sub {
     font-size: 0.92rem;
     color: var(--vp-c-text-2);
@@ -109,33 +97,23 @@
     gap: 0.5rem;
     flex-shrink: 0;
     padding: 0.6rem 1.3rem;
-    border-radius: 10px;
+    border-radius: 8px;
     font-size: 0.95rem;
     font-weight: 600;
     text-decoration: none !important;
     color: var(--vp-button-brand-text) !important;
     background-color: var(--vp-button-brand-bg);
     border: 1px solid var(--vp-button-brand-border);
-    transition:
-      background-color 0.2s,
-      box-shadow 0.2s,
-      transform 0.15s;
+    transition: background-color 0.2s;
 
     &:hover {
       background-color: var(--vp-button-brand-hover-bg);
       border-color: var(--vp-button-brand-hover-border);
-      box-shadow: 0 6px 20px rgba(111, 75, 176, 0.4);
-      transform: translateY(-2px);
     }
   }
 
   .solstice-banner-arrow {
     font-size: 0.85em;
-    transition: transform 0.2s ease;
-  }
-
-  .solstice-banner-btn:hover .solstice-banner-arrow {
-    transform: translateX(3px);
   }
 
   @media (max-width: 640px) {
