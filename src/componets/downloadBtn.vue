@@ -106,32 +106,25 @@
     background-color: var(--vp-button-brand-bg);
     color: var(--vp-button-brand-text) !important;
     border: 1px solid var(--vp-button-brand-border);
-    border-radius: 10px;
+    border-radius: 8px;
     font-size: 1.1rem;
     font-weight: 600;
     text-decoration: none !important;
     transition:
       background-color 0.2s,
-      border-color 0.2s,
-      box-shadow 0.2s,
-      transform 0.15s;
+      border-color 0.2s;
     cursor: pointer;
-    box-shadow: 0 4px 16px rgba(111, 75, 176, 0.28);
 
     &:hover {
       background-color: var(--vp-button-brand-hover-bg);
       border-color: var(--vp-button-brand-hover-border);
       color: var(--vp-button-brand-hover-text) !important;
-      box-shadow: 0 6px 24px rgba(111, 75, 176, 0.48);
-      transform: translateY(-2px);
     }
 
     &:active {
       background-color: var(--vp-button-brand-active-bg);
       border-color: var(--vp-button-brand-active-border);
       color: var(--vp-button-brand-active-text) !important;
-      transform: translateY(0);
-      box-shadow: 0 2px 8px rgba(111, 75, 176, 0.2);
     }
 
     &--loading {
